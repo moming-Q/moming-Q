@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="196" viewBox="0 0 920 196" role="img" aria-label="moming-Q — NWPU 软件工程 · 无人机飞控 × 液态玻璃 UI × AI 工具链">
+  <defs>
+    <linearGradient id="pBgL" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F8FAFC"/>
+      <stop offset="60%" stop-color="#F1F7FA"/>
+      <stop offset="100%" stop-color="#F8FAFC"/>
+    </linearGradient>
+    <radialGradient id="pBreathL" cx="80%" cy="50%" r="36%">
+      <stop offset="0%" stop-color="#06B6D4" stop-opacity="0.16"/>
+      <stop offset="58%" stop-color="#06B6D4" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#06B6D4" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="pArcL" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0891B2" stop-opacity="0.82"/>
+      <stop offset="55%" stop-color="#06B6D4" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#0E7490" stop-opacity="0.28"/>
+    </linearGradient>
+    <clipPath id="pClipL">
+      <rect x="1" y="1" width="918" height="194" rx="22"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#pClipL)">
+    <rect width="920" height="196" fill="url(#pBgL)"/>
+    <rect width="920" height="196" fill="url(#pBreathL)" opacity="0.88">
+      <animate attributeName="opacity" values="0.65;1;0.65" dur="9s" repeatCount="indefinite"/>
+    </rect>
+
+    <g transform="translate(756, 98)">
+      <ellipse cx="0" cy="0" rx="84" ry="44" fill="#FFFFFF" fill-opacity="0.78" stroke="url(#pArcL)" stroke-width="1.5"/>
+      <ellipse cx="0" cy="0" rx="66" ry="30" fill="none" stroke="#0F172A" stroke-opacity="0.07" stroke-width="0.9"/>
+      <path d="M -44 -28 Q 0 -38 44 -28" fill="none" stroke="#FFFFFF" stroke-opacity="0.95" stroke-width="1.8" stroke-linecap="round"/>
+      <path d="M -38 28 Q 0 37 38 28" fill="none" stroke="#0891B2" stroke-opacity="0.58" stroke-width="1.3" stroke-linecap="round"/>
+      <circle cx="0" cy="0" r="3" fill="#0891B2" fill-opacity="0.85"/>
+    </g>
+
+    <text x="58" y="88" fill="#0F172A" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="44" font-weight="750" letter-spacing="-1">moming-Q</text>
+    <text x="60" y="124" fill="#334155" font-family="'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="15.5" font-weight="600">西北工业大学 软件工程 · 无人机飞控 × 液态玻璃 UI × AI 工具链</text>
+    <text x="60" y="156" fill="#64748B" font-family="'Cascadia Code', 'JetBrains Mono', Consolas, monospace" font-size="11.5" letter-spacing="0.5">PX4 &amp; C++ · WebGL GLSL &amp; Capacitor · Agentic Workflow · Q-moming</text>
+  </g>
+
+  <rect x="1" y="1" width="918" height="194" rx="22" fill="none" stroke="#0F172A" stroke-opacity="0.09" stroke-width="1"/>
+</svg>
