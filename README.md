@@ -14,14 +14,6 @@
 
 西北工业大学软件学院软件工程大二（2025 级），偏好克制留白与反复打磨，从底层飞控仿真到像素级光学动效都有落地实践。
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/divider-light.svg" />
-    <img alt="" src="./assets/divider-dark.svg" width="100%" />
-  </picture>
-</p>
-
 ## 三条主线
 
 <p>
@@ -37,14 +29,6 @@
 <p>
   <img src="./assets/icon-ai.svg" width="18" height="18" align="absmiddle" alt="" />&nbsp;&nbsp;<strong>AI 工具链与视觉设计</strong><br/>
   日常以 <code>Cursor</code>、<code>Claude Code</code>、<code>Gemini</code>、<code>DeepSeek</code> 构建端到端开发与自动化回归流；关注 <code>Apple HIG</code> 留白审美、高密度竞赛演示设计、纯手写 SVG / 玻璃态组件、摄影平面，以及 <code>Flow</code> 原创封面与配乐创作（署名 <code>Q-moming</code>）。
-</p>
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/divider-light.svg" />
-    <img alt="" src="./assets/divider-dark.svg" width="100%" />
-  </picture>
 </p>
 
 ## 代表作品
@@ -70,14 +54,6 @@
 
 - [**Kivo**](https://github.com/moming-Q/Kivo) — 面向高校学生的本地多智能体 AI 工作台实践（`TypeScript` / `Electron`，探索多智能体协作、科研绘图与文档导出流）。
 - [**cross-border-wms**](https://github.com/moming-Q/cross-border-wms) — 面向跨境仓储与库存流转场景的 `JavaScript` 仓库管理系统实践。
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/divider-light.svg" />
-    <img alt="" src="./assets/divider-dark.svg" width="100%" />
-  </picture>
-</p>
 
 ## 竞赛奖项
 
